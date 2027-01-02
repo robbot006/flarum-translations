@@ -1213,7 +1213,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/huseyinfiliz/traderfeedback/v3.3.1/resources/locale/en.yml',
 	],
 	'ianm-boring-avatars' => [
-		'beta' => 'https://raw.githubusercontent.com/imorland/flarum-ext-boring-avatars/2.0.0-beta.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/imorland/flarum-ext-boring-avatars/2.0.0/locale/en.yml',
 	],
 	'ianm-follow-users' => [
 		'tag' => 'https://raw.githubusercontent.com/imorland/follow-users/2.1.4/resources/locale/en.yml',
