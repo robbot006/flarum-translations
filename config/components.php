@@ -790,7 +790,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/flarum/suspend/v2.1.3/locale/en.yml',
 	],
 	'flarum-tags' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/tags/v2.1.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/tags/v2.1.3/locale/en.yml',
 	],
 	'flectar-fancybox' => [
 		'tag' => 'https://raw.githubusercontent.com/flectar/flarum-ext-fancybox/3.1.0/locale/en.yml',
