@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Du er blevet suspenderet i {timeReadable}",
                 "user_suspended_indefinite_text": "Du er blevet suspenderet for altid",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Du er ikke længere suspenderet"
             },
             "suspension_info": {

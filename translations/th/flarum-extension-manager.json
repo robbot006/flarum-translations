@@ -24,6 +24,7 @@
                     "library_hint": "",
                     "server_error": "",
                     "show_more": "",
+                    "open_flarum_org": "",
                     "open_packagist": "",
                     "tabs": {
                         "label": "",
@@ -34,6 +35,10 @@
                         "libraries": ""
                     },
                     "extension": {
+                        "by": "",
+                        "experienced_developer": "",
+                        "discussion": "",
+                        "released": "",
                         "downloads": "",
                         "badges": {
                             "abandoned": ""
@@ -142,6 +147,8 @@
                     "checking": "",
                     "overrides": "",
                     "row_overrides": "",
+                    "held_back": "",
+                    "row_held_back": "",
                     "row_blocked": "",
                     "row_updating": "",
                     "row_unknown": "",
@@ -467,6 +474,8 @@
                 "core_db_failed": "",
                 "core_db_failed_undone": "",
                 "core_db_unchanged": "",
+                "core_held_back": "",
+                "core_out_of_reach": "",
                 "core_moved": "",
                 "core_same_version": "",
                 "downloaded": "",
@@ -559,6 +568,7 @@
                 "no_lock": ""
             },
             "discover": {
+                "next_page_unavailable": "",
                 "unexpected": "",
                 "unreachable": ""
             },

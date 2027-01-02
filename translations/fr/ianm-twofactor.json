@@ -192,6 +192,7 @@
                 "user": {
                     "two_factor_enabled": "A activé l'authentification à deux facteurs pour {username}",
                     "two_factor_disabled": "A désactivé l'authentification à deux facteurs pour {username}",
+                    "two_factor_revoked": "",
                     "two_factor_device_changed": "A modifié l'appareil d'authentification à deux facteurs pour {username}",
                     "two_factor_backup_codes_regenerated": "",
                     "two_factor_backup_code_used": "A utilisé un code de secours à deux facteurs pour {username} ({remaining} restant(s))",

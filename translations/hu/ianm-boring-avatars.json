@@ -1,6 +1,11 @@
 {
     "ianm-boring-avatars": {
         "admin": {
+            "basics": {
+                "avatar_driver_options": {
+                    "boring_avatars": ""
+                }
+            },
             "settings": {
                 "color1": "1. szín",
                 "color2": "2. szín",
@@ -15,7 +20,16 @@
                 "driver_not_active_warning": "Nem az „Unalmas profilképek” az aktív profilkép-illesztőprogram.",
                 "driver_not_active_warning_link": "Ugorjon a Beállítások > Alapok részhez, hogy aktiválja.",
                 "theme": "Téma",
-                "theme_help": "Az unalmas profilképekhez használandó téma.\n"
+                "theme_help": "Az unalmas profilképekhez használandó téma.\n",
+                "themes": {
+                    "bauhaus": "",
+                    "beam": "",
+                    "marble": "",
+                    "pixel": "",
+                    "ring": "",
+                    "spinningring": "",
+                    "sunset": ""
+                }
             }
         }
     },

@@ -1,6 +1,11 @@
 {
     "ianm-boring-avatars": {
         "admin": {
+            "basics": {
+                "avatar_driver_options": {
+                    "boring_avatars": ""
+                }
+            },
             "settings": {
                 "color1": "Farbe 1",
                 "color2": "Farbe 2",
@@ -15,7 +20,16 @@
                 "driver_not_active_warning": "„Boring Avatars“ ist nicht der aktive Avatar-Treiber.",
                 "driver_not_active_warning_link": "Öffne die „Grundeinstellungen“, um sie dort zu aktivieren.",
                 "theme": "Theme",
-                "theme_help": "Das Theme, welches für die Boring Avatars verwendet wird.\n"
+                "theme_help": "Das Theme, welches für die Boring Avatars verwendet wird.\n",
+                "themes": {
+                    "bauhaus": "",
+                    "beam": "",
+                    "marble": "",
+                    "pixel": "",
+                    "ring": "",
+                    "spinningring": "",
+                    "sunset": ""
+                }
             }
         }
     },

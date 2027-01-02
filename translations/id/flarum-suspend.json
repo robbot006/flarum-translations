@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Anda telah ditangguhkan selama {timeReadable}",
                 "user_suspended_indefinite_text": "Anda telah ditangguhkan tanpa batas waktu",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Anda telah dibebaskan dari penangguhan"
             },
             "suspension_info": {

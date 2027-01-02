@@ -137,6 +137,10 @@
             }
         },
         "email": {
+            "password_replaced_notice": {
+                "subject": "",
+                "body": ""
+            },
             "provider_email_change_notice": {
                 "subject": "E-mail-cím módosítása kérve",
                 "body": "Miután bejelentkezett a(z) {forum} oldalra a(z) {provider}-fiókjával, kérést nyújtottak be a fiókja e-mail-címének erre történő módosítására: {new_email}. A módosítás akkor lép érvénybe, ha megerősíti az új címet.\n\nHa ezt nem Ön kezdeményezte, akkor a(z) {provider}-fiókját valószínűleg feltörték. Biztosítsa a fiók biztonságát, és vegye fel a kapcsolatot a(z) {forum} rendszergazdáival.\n"

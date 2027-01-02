@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Byli jste pozastaveni na dobu {timeReadable}",
                 "user_suspended_indefinite_text": "Byli jste pozastaveni na dobu neurčitou",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Byla vám zrušena pozastavená činnost"
             },
             "suspension_info": {

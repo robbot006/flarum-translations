@@ -190,6 +190,7 @@
                 "user": {
                     "two_factor_enabled": "Ativou a autenticação de dois fatores de {username}",
                     "two_factor_disabled": "Desativou a autenticação de dois fatores de {username}",
+                    "two_factor_revoked": "",
                     "two_factor_device_changed": "Alterou o dispositivo de autenticação de dois fatores de {username}",
                     "two_factor_backup_codes_regenerated": "",
                     "two_factor_backup_code_used": "Utilizou um código de recuperação da autenticação de dois fatores de {username} ({remaining} restantes)",

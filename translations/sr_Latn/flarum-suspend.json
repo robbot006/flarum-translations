@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Suspendovani ste na {timeReadable}",
                 "user_suspended_indefinite_text": "Suspendovani ste na neodređeno vreme",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Ukinuta vam je suspenzija"
             },
             "suspension_info": {

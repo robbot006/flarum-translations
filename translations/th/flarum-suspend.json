@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "คุณถูกระงับการใช้งานเป็นเวลา {timeReadable}",
                 "user_suspended_indefinite_text": "คุณถูกระงับการใช้งานอย่างไม่มีกำหนด",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "คุณได้รับการยกเลิกการระงับการใช้งานแล้ว"
             },
             "suspension_info": {

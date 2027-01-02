@@ -131,6 +131,10 @@
             }
         },
         "email": {
+            "password_replaced_notice": {
+                "subject": "",
+                "body": ""
+            },
             "provider_email_change_notice": {
                 "subject": "Alteração de Endereço de E-mail Pedida",
                 "body": "Depois de iniciar sessão em {forum} com {provider}, foi pedida a alteração do endereço de e-mail da sua conta para {new_email}. A alteração entra em vigor quando confirmar o novo endereço.\n\nSe não pediu esta alteração, a sua conta {provider} pode estar comprometida. Proteja-a e contacte a administração de {forum}.\n"

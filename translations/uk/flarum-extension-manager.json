@@ -25,6 +25,7 @@
                     "library_hint": "",
                     "server_error": "Сервіс зараз недоступний. Спробуйте пізніше.",
                     "show_more": "Показати ще",
+                    "open_flarum_org": "",
                     "open_packagist": "{name} у Packagist",
                     "tabs": {
                         "label": "Показати",
@@ -37,6 +38,10 @@
                         "extensions": "Розширення"
                     },
                     "extension": {
+                        "by": "",
+                        "experienced_developer": "",
+                        "discussion": "",
+                        "released": "",
                         "downloads": "{count, plural, one {Завантажень: {formattedCount}} other {Завантажень: {formattedCount}}}",
                         "badges": {
                             "abandoned": "Більше не підтримується",
@@ -180,6 +185,8 @@
                     "checking": "Перевіряємо решту розширень ({count, plural, one {#} other {#}})…",
                     "overrides": "{count, plural, one {Це розширення замінює частину самого Flarum власною копією, прив’язаною до версії, для якої її написано. Заявленої сумісності з Flarum {version} недостатньо.} other {Ці розширення замінюють частини самого Flarum власними копіями, прив’язаними до версії, для якої їх написано. Заявленої сумісності з Flarum {version} недостатньо.}} Якщо оновлення порушить роботу сайту, його буде скасовано. {count, plural, one {Порадьтеся з автором розширення або видаліть його на час оновлення.} other {Порадьтеся з авторами розширень або видаліть їх на час оновлення.}} Composer завантажує ці копії навіть тоді, коли розширення вимкнено.",
                     "row_overrides": "замінює {classes}",
+                    "held_back": "",
+                    "row_held_back": "",
                     "row_blocked": "немає випуску для цієї версії Flarum, вимагає {requires}",
                     "row_updating": "буде оновлено до {version}",
                     "row_unknown": "не вдалося перевірити",
@@ -564,6 +571,8 @@
                 "core_db_failed": "Файли Flarum оновлено, але не вдалося оновити базу даних: {error}",
                 "core_db_failed_undone": "Файли Flarum оновлено, але оновити базу даних не вдалося ({error}). Оновлення скасовано, щоб на сайті не залишився екран «Оновити Flarum».",
                 "core_db_unchanged": "після міграцій у базі даних досі записано Flarum {version}.",
+                "core_held_back": "",
+                "core_out_of_reach": "",
                 "core_moved": "Flarum оновлено з {from} до {to}, тому базу даних одразу приведено у відповідність до нової версії",
                 "core_same_version": "У Flarum і далі записано {version}, тобто версію нового коду. Базу даних буде оновлено разом з іншими міграціями",
                 "downloaded": "Завантажено {package}",
@@ -657,6 +666,7 @@
                 "no_lock": "Не вдалося прочитати composer.lock і визначити, що потрібно для оновлення."
             },
             "discover": {
+                "next_page_unavailable": "",
                 "unexpected": "Packagist повернув неочікувану відповідь.",
                 "unreachable": "Не вдалося підключитися до Packagist."
             },

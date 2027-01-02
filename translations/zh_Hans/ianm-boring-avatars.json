@@ -1,6 +1,11 @@
 {
     "ianm-boring-avatars": {
         "admin": {
+            "basics": {
+                "avatar_driver_options": {
+                    "boring_avatars": ""
+                }
+            },
             "settings": {
                 "color1": "颜色 1",
                 "color2": "颜色 2",
@@ -15,7 +20,16 @@
                 "driver_not_active_warning": "尚未使用 Boring Avatars 头像生成功能。",
                 "driver_not_active_warning_link": "请前往「常规」页面启用。",
                 "theme": "风格",
-                "theme_help": "选择 Boring Avatars 使用的头像风格。\n"
+                "theme_help": "选择 Boring Avatars 使用的头像风格。\n",
+                "themes": {
+                    "bauhaus": "",
+                    "beam": "",
+                    "marble": "",
+                    "pixel": "",
+                    "ring": "",
+                    "spinningring": "",
+                    "sunset": ""
+                }
             }
         }
     },

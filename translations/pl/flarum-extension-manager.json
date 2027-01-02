@@ -25,6 +25,7 @@
                     "library_hint": "Sposób konfiguracji znajdziesz w dokumentacji pakietu. Aby usunąć bibliotekę, użyj Composera.",
                     "server_error": "Nie udało się wykonać wyszukiwania. Packagist może być nieosiągalny z tego serwera.",
                     "show_more": "Pokaż więcej",
+                    "open_flarum_org": "",
                     "open_packagist": "{name} w serwisie Packagist",
                     "tabs": {
                         "label": "Pokaż",
@@ -37,6 +38,10 @@
                         "extensions": "Rozszerzenia"
                     },
                     "extension": {
+                        "by": "",
+                        "experienced_developer": "",
+                        "discussion": "",
+                        "released": "",
                         "downloads": "{count, plural, one {{formattedCount} pobranie} few {{formattedCount} pobrania} many {{formattedCount} pobrań} other {{formattedCount} pobrania}}",
                         "badges": {
                             "abandoned": "porzucone",
@@ -180,6 +185,8 @@
                     "checking": "Sprawdzanie {count, plural, one {# kolejnego rozszerzenia} other {# kolejnych rozszerzeń}}…",
                     "overrides": "{count, plural, one {To rozszerzenie zastępuje część samego Flarum, więc deklaracja obsługi Flarum {version} nie wystarczy: jego kopia odpowiada wersji Flarum, dla której zostało napisane.} other {Te rozszerzenia zastępują części samego Flarum, więc deklaracja obsługi Flarum {version} nie wystarczy: ich kopie odpowiadają wersji Flarum, dla której zostały napisane.}} Jeśli aktualizacja zepsuje stronę, zostanie wycofana. Najpierw skontaktuj się z {count, plural, one {autorem} other {autorami}} lub usuń je na czas aktualizacji – wyłączenie nie wystarczy, ponieważ Composer nadal wczytuje kopię.",
                     "row_overrides": "zastępuje {classes}",
+                    "held_back": "",
+                    "row_held_back": "",
                     "row_blocked": "brak wydania dla tej wersji Flarum – wymaga {requires}",
                     "row_updating": "zostanie zaktualizowane do wersji {version}",
                     "row_unknown": "nie udało się sprawdzić",
@@ -565,6 +572,8 @@
                 "core_db_failed": "Pliki Flarum zostały zaktualizowane, ale bazy danych nie udało się zaktualizować: {error}",
                 "core_db_failed_undone": "Pliki Flarum zostały zaktualizowane, ale bazy danych nie udało się zaktualizować ({error}), więc aktualizacja została wycofana, zanim strona zaczęłaby wyświetlać komunikat „Update Flarum”.",
                 "core_db_unchanged": "po migracji w bazie danych nadal zapisana jest wersja Flarum {version}.",
+                "core_held_back": "",
+                "core_out_of_reach": "",
                 "core_moved": "Flarum zostało zaktualizowane z wersji {from} do {to}, więc baza danych została od razu zaktualizowana",
                 "core_same_version": "W bazie danych nadal zapisana jest wersja Flarum {version}, czyli wersję nowego kodu, więc baza danych zostanie zaktualizowana razem z pozostałymi migracjami",
                 "downloaded": "Pobrano {package}",
@@ -658,6 +667,7 @@
                 "no_lock": "Menedżer rozszerzeń nie mógł odczytać pliku composer.lock, więc nie może ustalić, z czym wiązałaby się aktualizacja."
             },
             "discover": {
+                "next_page_unavailable": "",
                 "unexpected": "Packagist zwrócił nieoczekiwaną odpowiedź.",
                 "unreachable": "Nie udało się połączyć z serwisem Packagist."
             },

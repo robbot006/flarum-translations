@@ -192,6 +192,7 @@
                 "user": {
                     "two_factor_enabled": "A kétlépcsős hitelesítés bekapcsolva {username} számára",
                     "two_factor_disabled": "A kétlépcsős hitelesítés kikapcsolva {username} számára",
+                    "two_factor_revoked": "",
                     "two_factor_device_changed": "{username} kétlépcsős hitelesítési eszköze megváltoztatva",
                     "two_factor_backup_codes_regenerated": "",
                     "two_factor_backup_code_used": "{username} felhasznált egy tartalék kétlépcsős kódot ({remaining} maradt)",

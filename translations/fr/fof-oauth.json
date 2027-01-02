@@ -137,6 +137,10 @@
             }
         },
         "email": {
+            "password_replaced_notice": {
+                "subject": "",
+                "body": ""
+            },
             "provider_email_change_notice": {
                 "subject": "Demande de modification de l'adresse de courriel",
                 "body": "Après vous être connecté à {forum} avec {provider}, une modification de l'adresse e-mail de votre compte vers {new_email} a été demandée. Cette modification prendra effet une fois la nouvelle adresse confirmée.\n\nSi vous n'êtes pas à l'origine de cette demande, votre compte {provider} pourrait être compromis. Sécurisez-le et contactez les administrateurs de {forum}.\n"

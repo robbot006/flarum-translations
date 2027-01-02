@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "{timeReadable} kadar askıya alındınız",
                 "user_suspended_indefinite_text": "Süresiz olarak askıya alındınız",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Askıya alınmanız sona erdi"
             },
             "suspension_info": {

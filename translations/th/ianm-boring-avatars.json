@@ -1,6 +1,11 @@
 {
     "ianm-boring-avatars": {
         "admin": {
+            "basics": {
+                "avatar_driver_options": {
+                    "boring_avatars": ""
+                }
+            },
             "settings": {
                 "color1": "สี 1",
                 "color2": "สี 2",
@@ -15,7 +20,16 @@
                 "driver_not_active_warning": "",
                 "driver_not_active_warning_link": "",
                 "theme": "Theme",
-                "theme_help": "theme ที่จะใช้สำหรับ boring avatars"
+                "theme_help": "theme ที่จะใช้สำหรับ boring avatars",
+                "themes": {
+                    "bauhaus": "",
+                    "beam": "",
+                    "marble": "",
+                    "pixel": "",
+                    "ring": "",
+                    "spinningring": "",
+                    "sunset": ""
+                }
             }
         }
     },

@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "你已被封禁 {timeReadable}",
                 "user_suspended_indefinite_text": "你已被永久封禁",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "你的封禁已解除"
             },
             "suspension_info": {

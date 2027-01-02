@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Du wurdest für {timeReadable} ausgeschlossen",
                 "user_suspended_indefinite_text": "Du wurdest für unbestimmte Zeit ausgeschlossen",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Du wurdest entsperrt"
             },
             "suspension_info": {

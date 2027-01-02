@@ -25,6 +25,7 @@
                     "library_hint": "",
                     "server_error": "Teenus pole praegu saadaval. Palun proovi hiljem uuesti.",
                     "show_more": "Näita lisa",
+                    "open_flarum_org": "",
                     "open_packagist": "{name} saidil Packagist",
                     "tabs": {
                         "label": "Näita",
@@ -37,6 +38,10 @@
                         "extensions": "Lisaprogrammid"
                     },
                     "extension": {
+                        "by": "",
+                        "experienced_developer": "",
+                        "discussion": "",
+                        "released": "",
                         "downloads": "",
                         "badges": {
                             "abandoned": "hüljatud",
@@ -178,6 +183,8 @@
                     "checking": "",
                     "overrides": "{count, plural, one {See lisaprogramm asendab osa Flarumist endast, seega ei piisa üksnes märkest, et see toetab Flarumi versiooni {version}: selle koopia on külmutatud selle Flarumi versiooni järgi, mille jaoks see loodi.} other {Need lisaprogrammid asendavad osasid Flarumist endast, seega ei piisa üksnes märkest, et need toetavad Flarumi versiooni {version}: nende koopiad on külmutatud selle Flarumi versiooni järgi, mille jaoks need loodi.}} Kui uuendus rikub saidi, taastatakse eelmine seis. Uuri esmalt {count, plural, one {autorilt} other {autoritelt}} või eemalda {count, plural, one {see} other {need}} uuendamise ajaks; üksnes keelamisest ei piisa, sest Composer laadib koopia ikkagi.",
                     "row_overrides": "asendab {classes}",
+                    "held_back": "",
+                    "row_held_back": "",
                     "row_blocked": "",
                     "row_updating": "uuendab versioonile {version}",
                     "row_unknown": "ei saanud kontrollida",
@@ -557,6 +564,8 @@
                 "core_db_failed": "",
                 "core_db_failed_undone": "",
                 "core_db_unchanged": "",
+                "core_held_back": "",
+                "core_out_of_reach": "",
                 "core_moved": "",
                 "core_same_version": "",
                 "downloaded": "{package} laaditi alla",
@@ -649,6 +658,7 @@
                 "no_lock": ""
             },
             "discover": {
+                "next_page_unavailable": "",
                 "unexpected": "",
                 "unreachable": "Teenusega Packagist ei saadud ühendust."
             },

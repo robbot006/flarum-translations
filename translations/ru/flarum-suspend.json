@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Вы были заблокированы на {timeReadable}",
                 "user_suspended_indefinite_text": "Вы заблокированы на неопределённый срок",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Вас разблокировали"
             },
             "suspension_info": {

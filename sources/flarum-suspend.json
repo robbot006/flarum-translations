@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "You have been suspended for {timeReadable}",
                 "user_suspended_indefinite_text": "You have been suspended indefinitely",
+                "user_suspended_unknown_length_text": "You have been suspended",
                 "user_unsuspended_text": "You have been unsuspended"
             },
             "suspension_info": {

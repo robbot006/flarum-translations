@@ -25,6 +25,7 @@
                     "library_hint": "",
                     "server_error": "Die Suche konnte nicht durchgeführt werden. Möglicherweise ist Packagist von diesem Server aus nicht erreichbar.",
                     "show_more": "Mehr anzeigen",
+                    "open_flarum_org": "",
                     "open_packagist": "{name} auf Packagist",
                     "tabs": {
                         "label": "Anzeigen",
@@ -37,6 +38,10 @@
                         "extensions": "Erweiterungen"
                     },
                     "extension": {
+                        "by": "",
+                        "experienced_developer": "",
+                        "discussion": "",
+                        "released": "",
                         "downloads": "{count, plural, one {{formattedCount} Download} other {{formattedCount} Downloads}}",
                         "badges": {
                             "abandoned": "aufgegeben",
@@ -192,6 +197,8 @@
                     "checking": "{count, plural, one {# weitere Erweiterung} other {# weitere Erweiterungen}} werden geprüft…",
                     "overrides": "{count, plural, one {Diese Erweiterung ersetzt einen Teil von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützt: Ihre Version ist auf die Flarum-Version eingefroren, für die sie geschrieben wurde.} other {Diese Erweiterungen ersetzen Teile von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützen: Ihre Versionen sind auf die Flarum-Version eingefroren, für die sie geschrieben wurden.}} Sollte die Aktualisierung die Website lahmlegen, wird die ursprüngliche Version wiederhergestellt. Wende dich zunächst an {count, plural, one {den Autor} other {die Autoren}} oder entferne {count, plural, one {es} other {sie}} für die Aktualisierung; eine Deaktivierung reicht nicht aus, da Composer die Kopie weiterhin lädt.",
                     "row_overrides": "ersetzt {classes}",
+                    "held_back": "",
+                    "row_held_back": "",
                     "row_blocked": "keine Version für dieses Flarum — benötigt {requires}",
                     "row_updating": "wird auf {version} aktualisieren",
                     "row_unknown": "konnte nicht geprüft werden",
@@ -576,6 +583,8 @@
                 "core_db_failed": "Die Dateien von Flarum wurden aktualisiert, die Datenbank konnte jedoch nicht aktualisiert werden: {error}",
                 "core_db_failed_undone": "Die Dateien von Flarum wurden aktualisiert, die Datenbank konnte jedoch nicht aktualisiert werden ({error}), sodass die Aktualisierung rückgängig gemacht wurde, bevor die Seite mit der Meldung „Flarum aktualisieren“ angezeigt wurde.",
                 "core_db_unchanged": "die Datenbank vermerkt nach der Migration immer noch Flarum {version}.",
+                "core_held_back": "",
+                "core_out_of_reach": "",
                 "core_moved": "Flarum wurde von {from} nach {to} verschoben, sodass die Datenbank sofort auf den neuesten Stand gebracht wurde",
                 "core_same_version": "Flarum speichert weiterhin {version}, die Version seines neuen Codes, sodass seine Datenbank mit den anderen Migrationen auf den neuesten Stand gebracht wird",
                 "downloaded": "{package} heruntergeladen",
@@ -669,6 +678,7 @@
                 "no_lock": ""
             },
             "discover": {
+                "next_page_unavailable": "",
                 "unexpected": "",
                 "unreachable": "Packagist konnte nicht erreicht werden."
             },

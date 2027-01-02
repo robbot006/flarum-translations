@@ -1,6 +1,11 @@
 {
     "ianm-boring-avatars": {
         "admin": {
+            "basics": {
+                "avatar_driver_options": {
+                    "boring_avatars": ""
+                }
+            },
             "settings": {
                 "color1": "Renk 1",
                 "color2": "Renk 2",
@@ -15,7 +20,16 @@
                 "driver_not_active_warning": "",
                 "driver_not_active_warning_link": "",
                 "theme": "Tema",
-                "theme_help": "Sıkıcı avatarlar için kullanılacak tema.\n"
+                "theme_help": "Sıkıcı avatarlar için kullanılacak tema.\n",
+                "themes": {
+                    "bauhaus": "",
+                    "beam": "",
+                    "marble": "",
+                    "pixel": "",
+                    "ring": "",
+                    "spinningring": "",
+                    "sunset": ""
+                }
             }
         }
     },

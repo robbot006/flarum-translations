@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Siz {timeReadable} wagtlyk blok edildiňiz",
                 "user_suspended_indefinite_text": "Siz hemişelik blok edildiňiz",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Sizi blokdan aýyrdylar"
             },
             "suspension_info": {

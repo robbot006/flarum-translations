@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "あなたのアカウントは一時利用停止({timeReadable})されました",
                 "user_suspended_indefinite_text": "あなたのアカウントは永久利用停止されました",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "アカウント利用停止が解除されました"
             },
             "suspension_info": {

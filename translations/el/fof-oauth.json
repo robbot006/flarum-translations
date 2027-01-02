@@ -129,6 +129,10 @@
             }
         },
         "email": {
+            "password_replaced_notice": {
+                "subject": "",
+                "body": ""
+            },
             "provider_email_change_notice": {
                 "subject": "",
                 "body": ""

@@ -131,6 +131,10 @@
             }
         },
         "email": {
+            "password_replaced_notice": {
+                "subject": "",
+                "body": ""
+            },
             "provider_email_change_notice": {
                 "subject": "Prośba o zmianę adresu e-mail",
                 "body": "Po zalogowaniu się na forum {forum} za pomocą usługi {provider} poproszono o zmianę adresu e-mail Twojego konta na {new_email}. Zmiana zacznie obowiązywać po potwierdzeniu nowego adresu.\n\nJeśli to nie Ty, ktoś mógł uzyskać dostęp do Twojego konta w usłudze {provider}. Zabezpiecz je i skontaktuj się z administratorami forum {forum}.\n"

@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Teidät on jäädytetty {timeReadable}",
                 "user_suspended_indefinite_text": "Sinut on jäädytetty toistaiseksi",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Teidän jäädytys on poistettu"
             },
             "suspension_info": {

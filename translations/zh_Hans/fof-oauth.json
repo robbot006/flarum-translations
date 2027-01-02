@@ -137,6 +137,10 @@
             }
         },
         "email": {
+            "password_replaced_notice": {
+                "subject": "",
+                "body": ""
+            },
             "provider_email_change_notice": {
                 "subject": "请求变更邮箱地址",
                 "body": "因为你通过 {provider} 登录了 {forum}，系统需要需将你的账号邮箱地址更新为 {new_email}。请点击下方链接确认变更。\n\n如非本人操作，请联系 {forum} 管理员，你的 {provider} 账号可能已泄露，请尽快消除安全风险。\n"

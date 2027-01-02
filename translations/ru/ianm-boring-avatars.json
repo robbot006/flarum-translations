@@ -1,6 +1,11 @@
 {
     "ianm-boring-avatars": {
         "admin": {
+            "basics": {
+                "avatar_driver_options": {
+                    "boring_avatars": ""
+                }
+            },
             "settings": {
                 "color1": "Цвет 1",
                 "color2": "Цвет 2",
@@ -15,7 +20,16 @@
                 "driver_not_active_warning": "Скучные аватары не выбраны в качестве драйвера аватаров.",
                 "driver_not_active_warning_link": "Перейдите в «Основные» настройки, чтобы выбрать его.",
                 "theme": "Тема",
-                "theme_help": "Тема аватарок\n"
+                "theme_help": "Тема аватарок\n",
+                "themes": {
+                    "bauhaus": "",
+                    "beam": "",
+                    "marble": "",
+                    "pixel": "",
+                    "ring": "",
+                    "spinningring": "",
+                    "sunset": ""
+                }
             }
         }
     },

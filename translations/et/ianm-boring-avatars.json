@@ -1,6 +1,11 @@
 {
     "ianm-boring-avatars": {
         "admin": {
+            "basics": {
+                "avatar_driver_options": {
+                    "boring_avatars": ""
+                }
+            },
             "settings": {
                 "color1": "Värv 1",
                 "color2": "Värv 2",
@@ -15,7 +20,16 @@
                 "driver_not_active_warning": "Boring Avatar pole aktiivne avataride draiver.",
                 "driver_not_active_warning_link": "Mine põhiseadetesse, et see aktiveerida.",
                 "theme": "Teema",
-                "theme_help": "Teema, mida kasutatakse boring avataride jaoks.\n"
+                "theme_help": "Teema, mida kasutatakse boring avataride jaoks.\n",
+                "themes": {
+                    "bauhaus": "",
+                    "beam": "",
+                    "marble": "",
+                    "pixel": "",
+                    "ring": "",
+                    "spinningring": "",
+                    "sunset": ""
+                }
             }
         }
     },

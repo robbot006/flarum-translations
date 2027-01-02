@@ -1,6 +1,11 @@
 {
     "ianm-boring-avatars": {
         "admin": {
+            "basics": {
+                "avatar_driver_options": {
+                    "boring_avatars": ""
+                }
+            },
             "settings": {
                 "color1": "Màu 1",
                 "color2": "Màu 2",
@@ -15,7 +20,16 @@
                 "driver_not_active_warning": "Boring Avatars không phải là trình tạo ảnh đại diện đang được dùng.",
                 "driver_not_active_warning_link": "Hãy vào Cài đặt cơ bản để bật nó.",
                 "theme": "Chủ đề",
-                "theme_help": "Chủ đề được sử dụng cho boring avatars.\n"
+                "theme_help": "Chủ đề được sử dụng cho boring avatars.\n",
+                "themes": {
+                    "bauhaus": "",
+                    "beam": "",
+                    "marble": "",
+                    "pixel": "",
+                    "ring": "",
+                    "spinningring": "",
+                    "sunset": ""
+                }
             }
         }
     },

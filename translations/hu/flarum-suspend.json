@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Felfüggesztették {timeReadable}",
                 "user_suspended_indefinite_text": "Határozatlan ideig felfüggesztették",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "A felfüggesztését feloldották"
             },
             "suspension_info": {

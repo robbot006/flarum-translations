@@ -192,6 +192,7 @@
                 "user": {
                     "two_factor_enabled": "Włączono uwierzytelnianie dwuskładnikowe dla użytkownika {username}",
                     "two_factor_disabled": "Wyłączono uwierzytelnianie dwuskładnikowe dla użytkownika {username}",
+                    "two_factor_revoked": "",
                     "two_factor_device_changed": "Zmieniono urządzenie uwierzytelniające użytkownika {username}",
                     "two_factor_backup_codes_regenerated": "Wygenerowano nowe kody zapasowe uwierzytelniania dwuskładnikowego użytkownika {username}",
                     "two_factor_backup_code_used": "Użyto zapasowego kodu uwierzytelniania dwuskładnikowego użytkownika {username} (pozostało: {remaining})",

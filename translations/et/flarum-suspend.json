@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Sinu kasutajakonto on suletud kuni ajani {timeReadable}",
                 "user_suspended_indefinite_text": "Sinu kasutajakonto on määramata ajaks suletud",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Sinu kasutajakonto on taas sisse lülitatud"
             },
             "suspension_info": {

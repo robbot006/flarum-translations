@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "השעית לזמן של {timeReadable}",
                 "user_suspended_indefinite_text": "הושעית לצמויתות",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "ההשעיה שלך בוטלה"
             },
             "suspension_info": {

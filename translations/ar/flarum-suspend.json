@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "لقد تم إيقافك لمدة {timeReadable}",
                 "user_suspended_indefinite_text": "لقد تم إيقافك إلى أجل غير مسمى",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "لقد تم إلغاء إيقافك "
             },
             "suspension_info": {

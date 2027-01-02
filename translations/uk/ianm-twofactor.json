@@ -192,6 +192,7 @@
                 "user": {
                     "two_factor_enabled": "Увімкнено двофакторну автентифікацію для користувача {username}",
                     "two_factor_disabled": "Вимкнено двофакторну автентифікацію для користувача {username}",
+                    "two_factor_revoked": "",
                     "two_factor_device_changed": "Змінено пристрій двофакторної автентифікації для користувача {username}",
                     "two_factor_backup_codes_regenerated": "",
                     "two_factor_backup_code_used": "Використано резервний код двофакторної автентифікації для користувача {username} (залишилося: {remaining})",

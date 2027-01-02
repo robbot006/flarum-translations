@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Bạn đã bị đình chỉ trong {timeReadable}",
                 "user_suspended_indefinite_text": "Bạn đã bị đình chỉ vô thời hạn",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Bạn đã được bỏ đình chỉ"
             },
             "suspension_info": {

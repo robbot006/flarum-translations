@@ -137,6 +137,10 @@
             }
         },
         "email": {
+            "password_replaced_notice": {
+                "subject": "",
+                "body": ""
+            },
             "provider_email_change_notice": {
                 "subject": "Änderung der E-Mail-Adresse beantragt",
                 "body": "Nachdem du dich bei {forum} mit {provider} angemeldet hast, wurde eine Änderung der E-Mail-Adresse deines Kontos auf {new_email} beantragt. Die Änderung wird wirksam, sobald die neue Adresse bestätigt wurde.\n\nFalls du dies nicht warst, ist dein {provider}-Konto möglicherweise kompromittiert. Sichere es und wende dich an die Administratoren von {forum}.\n"

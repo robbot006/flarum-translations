@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Je bent geschorst voor {timeReadable}",
                 "user_suspended_indefinite_text": "Je bent voor onbepaalde tijd geschorst",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Je schorsing is ongedaan gemaakt"
             },
             "suspension_info": {

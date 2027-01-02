@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "आपको {timeReadable} के लिए निलंबित कर दिया गया है",
                 "user_suspended_indefinite_text": "आपको अनिश्चित काल के लिए निलंबित कर दिया गया है",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "आपको निलंबित कर दिया गया है"
             },
             "suspension_info": {

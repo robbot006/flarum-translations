@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Ați fost suspendat pentru {timeReadable}",
                 "user_suspended_indefinite_text": "Ați fost suspendat pe un termen nedeterminat",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "Suspendarea Dvs. a fost anulată"
             },
             "suspension_info": {

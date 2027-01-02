@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "Has estat suspès per {timeReadable}",
                 "user_suspended_indefinite_text": "El teu compte ha estat suspès indefinidament",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "El teu compte ha estat suspès"
             },
             "suspension_info": {

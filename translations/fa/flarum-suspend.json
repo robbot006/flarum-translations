@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "شما برای {timeReadable} تعلیق شدید",
                 "user_suspended_indefinite_text": "شما برای مدت نامحدودی تعلیق شده اید",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "شما رفع تعویق شده اید"
             },
             "suspension_info": {

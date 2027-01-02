@@ -9,6 +9,7 @@
             "notifications": {
                 "user_suspended_text": "{timeReadable} 동안 정지되었습니다",
                 "user_suspended_indefinite_text": "당신은 무기한 정지되었습니다",
+                "user_suspended_unknown_length_text": "",
                 "user_unsuspended_text": "정지가 해제되었습니다"
             },
             "suspension_info": {
