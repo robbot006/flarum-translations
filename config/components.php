@@ -721,7 +721,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/flarum/ai/v2.1.3/locale/en.yml',
 	],
 	'flarum-akismet' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/akismet/v2.1.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/akismet/v2.1.3/locale/en.yml',
 	],
 	'flarum-approval' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/approval/v2.1.2/locale/en.yml',
