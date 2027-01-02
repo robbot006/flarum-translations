@@ -826,7 +826,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/best-answer/2.1.4/resources/locale/en.yml',
 	],
 	'fof-blog' => [
-		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/blog/2.1.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/blog/2.1.3/locale/en.yml',
 	],
 	'fof-bookmarks' => [
 		'tag' => 'https://raw.githubusercontent.com/FriendsOfFlarum/bookmarks/2.2.2/locale/en.yml',
