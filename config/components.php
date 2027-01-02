@@ -766,7 +766,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/flarum/messages/v2.1.3/locale/en.yml',
 	],
 	'flarum-nicknames' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/nicknames/v2.1.2/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/nicknames/v2.1.3/locale/en.yml',
 	],
 	'flarum-oauth-provider' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/oauth-provider/v2.1.2/resources/locale/en.yml',
