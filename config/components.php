@@ -775,7 +775,7 @@ return [
 		'tag' => 'https://raw.githubusercontent.com/flarum/pusher/v2.1.3/locale/en.yml',
 	],
 	'flarum-realtime' => [
-		'tag' => 'https://raw.githubusercontent.com/flarum/realtime/v2.1.2/resources/locale/en.yml',
+		'tag' => 'https://raw.githubusercontent.com/flarum/realtime/v2.1.3/resources/locale/en.yml',
 	],
 	'flarum-statistics' => [
 		'tag' => 'https://raw.githubusercontent.com/flarum/statistics/v2.1.2/locale/en.yml',
